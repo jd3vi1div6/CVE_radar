@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CVE Radar">
+  <meta name="description" content="Codzienny monitoring krytycznych podatności i exploit intelligence.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>CVE Radar Monitor</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><div class="brand-icon">◈</div><div><h1>CVE Radar</h1><p>THREAT INTELLIGENCE MONITOR</p></div></div>
+    <button id="refreshBtn" class="icon-btn" aria-label="Odśwież">↻</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div><span class="eyebrow">CODZIENNY RAPORT · 06:00</span><h2>Krytyczne podatności</h2><p id="updatedAt">Oczekiwanie na dane…</p></div>
+      <div class="score-pill">CVSS ≥ 9.0</div>
+    </section>
+    <section class="stats">
+      <article><span id="countAll">—</span><small>Wyniki</small></article>
+      <article><span id="countKev">—</span><small>CISA KEV</small></article>
+      <article><span id="countPoc">—</span><small>Publiczne PoC</small></article>
+    </section>
+    <section class="controls">
+      <input id="searchInput" type="search" placeholder="Szukaj CVE, produktu lub opisu…" aria-label="Szukaj">
+      <label class="toggle"><input id="kevOnly" type="checkbox"><span>Tylko CISA KEV</span></label>
+    </section>
+    <section class="push-card">
+      <div><strong>Powiadomienia na iPhone</strong><p id="pushStatus">Dodaj aplikację do ekranu początkowego, aby włączyć Web Push.</p></div>
+      <button id="enablePush" class="primary">Włącz alerty</button>
+    </section>
+    <section class="section-head"><h3>Ostatnie podatności</h3><span id="resultCount"></span></section>
+    <div id="list" class="vuln-list"><div class="empty">Ładowanie danych…</div></div>
+    <section class="source-panel">
+      <h3>Źródła danych</h3>
+      <div id="sourceStatus" class="source-grid"></div>
+      <p class="footnote">CISA KEV oznacza potwierdzone wykorzystanie. Repozytoria PoC i wyniki wyszukiwania są wskazówkami do weryfikacji, nie dowodem ataku.</p>
+    </section>
+  </main>
+  <nav class="bottom-nav"><span class="active">▦<small>Podatności</small></span><span>◉<small>Źródła</small></span><span>⚙<small>Ustawienia</small></span></nav>
+  <dialog id="detailDialog"><div class="dialog-head"><button id="closeDialog" class="icon-btn">✕</button><span>ANALIZA PODATNOŚCI</span></div><div id="detailContent"></div></dialog>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

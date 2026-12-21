@@ -1,0 +1,14 @@
+{
+  "generated_at": null,
+  "sources": {
+    "NVD": "waiting_for_first_scan",
+    "CISA_KEV": "waiting_for_first_scan",
+    "FIRST_EPSS": "waiting_for_first_scan",
+    "CVE_Radar": "not_configured",
+    "GitHub": "waiting_for_first_scan",
+    "Exploit_DB": "waiting_for_first_scan",
+    "Metasploit": "waiting_for_first_scan",
+    "TrendAI_ZDI": "per_CVE_search_links"
+  },
+  "errors": []
+}

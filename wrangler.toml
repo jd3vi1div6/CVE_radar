@@ -1,0 +1,12 @@
+name = "cve-radar-push"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+# After creating a KV namespace, replace this placeholder with its real ID.
+[[kv_namespaces]]
+binding = "PUSH_SUBSCRIPTIONS"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+[vars]
+ALLOWED_ORIGIN = "https://YOUR_GITHUB_USERNAME.github.io"
+VAPID_PUBLIC_KEY = "REPLACE_WITH_VAPID_PUBLIC_KEY"
